@@ -1,0 +1,14 @@
+{
+  "questions": [
+    {
+      "prompt": "What is the primary purpose of machine maintenance?",
+      "options": ["Increase downtime", "Reduce lifespan", "Ensure reliability", "Lower safety"],
+      "answer": "Ensure reliability"
+    },
+    {
+      "prompt": "What safety gear is essential when operating a lathe machine?",
+      "options": ["Sandals", "Gloves", "Open-toe shoes", "Safety goggles"],
+      "answer": "Safety goggles"
+    }
+  ]
+}
