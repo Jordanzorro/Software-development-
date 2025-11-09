@@ -1,14 +1,204 @@
 {
   "questions": [
     {
-      "prompt": "What is the primary purpose of machine maintenance?",
-      "options": ["Increase downtime", "Reduce lifespan", "Ensure reliability", "Lower safety"],
-      "answer": "Ensure reliability"
+      "prompt": "What is the function of an inductive sensor in a mechatronic system?",
+      "options": [
+        "Convert rotary motion into electrical signal",
+        "Detect metallic objects without contact",
+        "Measure fluid pressure in a hydraulic system",
+        "Generate a pneumatic pilot signal"
+      ],
+      "answer": "Detect metallic objects without contact"
     },
     {
-      "prompt": "What safety gear is essential when operating a lathe machine?",
-      "options": ["Sandals", "Gloves", "Open-toe shoes", "Safety goggles"],
-      "answer": "Safety goggles"
+      "prompt": "In an AC motor, what is the benefit of a V-/f (voltage/frequency) control method?",
+      "options": [
+        "It eliminates the need for bearings",
+        "It reduces harmonic distortion significantly",
+        "It keeps the motor torque nearly constant over a wide speed range",
+        "It allows the motor to operate without any sensor feedback"
+      ],
+      "answer": "It keeps the motor torque nearly constant over a wide speed range"
+    },
+    {
+      "prompt": "What does the term “system approach” emphasize in the SMSCP curriculum? :contentReference[oaicite:1]{index=1}",
+      "options": [
+        "Studying components in isolation",
+        "Viewing the complete mechatronic system including flow of energy, mass & information",
+        "Focusing only on the mechanical parts of a system",
+        "Avoiding troubleshooting to focus on design"
+      ],
+      "answer": "Viewing the complete mechatronic system including flow of energy, mass & information"
+    },
+    {
+      "prompt": "Which component typically protects a pneumatic cylinder from excessive end-position shock? (in line with SMSCP level1 topics) :contentReference[oaicite:2]{index=2}",
+      "options": [
+        "Flow control valve",
+        "End-position cushioning",
+        "Solenoid directional control valve",
+        "Pressure switch"
+      ],
+      "answer": "End-position cushioning"
+    },
+    {
+      "prompt": "In a PLC-based automation system, what does the ‘scan time’ refer to?",
+      "options": [
+        "Time taken to compile the program",
+        "Time to send data to HMI",
+        "Time required for the PLC to read inputs, execute logic and update outputs",
+        "Time for power-on self test of the PLC"
+      ],
+      "answer": "Time required for the PLC to read inputs, execute logic and update outputs"
+    },
+    {
+      "prompt": "Which drive method is considered a “final control element” in the flow of energy and mass in a mechatronic module?",
+      "options": [
+        "Photocell sensor",
+        "Directional valve",
+        "Actuator (e.g., pneumatic cylinder or electric motor)",
+        "Control computer"
+      ],
+      "answer": "Actuator (e.g., pneumatic cylinder or electric motor)"
+    },
+    {
+      "prompt": "What is the main purpose of a thermal overload relay in an electric motor circuit?",
+      "options": [
+        "Filter harmonics from the power supply",
+        "Prevent excessive current due to motor overload or bearing failure",
+        "Convert AC to DC for the motor windings",
+        "Enhance the starting torque of the motor"
+      ],
+      "answer": "Prevent excessive current due to motor overload or bearing failure"
+    },
+    {
+      "prompt": "When reading a pneumatic circuit diagram, what does a symbol with a spring return indicate?",
+      "options": [
+        "The valve is manually operated",
+        "The valve returns to its initial position when actuation is removed",
+        "The valve is locked in position by default",
+        "The valve uses an electric actuator"
+      ],
+      "answer": "The valve returns to its initial position when actuation is removed"
+    },
+    {
+      "prompt": "What role does a tachogenerator play in a mechatronic drive system?",
+      "options": [
+        "Generate compressed air for pneumatic systems",
+        "Measure rotational speed and convert to proportional voltage",
+        "Act as a mechanical coupling between shafts",
+        "Act as a hydraulic amplifier"
+      ],
+      "answer": "Measure rotational speed and convert to proportional voltage"
+    },
+    {
+      "prompt": "Why is preventive maintenance important in a mechatronic system module?",
+      "options": [
+        "It increases energy consumption deliberately",
+        "It avoids system downtime and extends component life",
+        "It always eliminates the need for troubleshooting",
+        "It is only required in mechanical systems"
+      ],
+      "answer": "It avoids system downtime and extends component life"
+    },
+    {
+      "prompt": "What is the meaning of a 5/3-way directional control valve in pneumatic systems? :contentReference[oaicite:3]{index=3}",
+      "options": [
+        "5 ports, 3 switching positions",
+        "5 switching positions, 3 ports",
+        "5 bar pressure rating and 3 litres per minute flow",
+        "5 exhausts and 3 outputs"
+      ],
+      "answer": "5 ports, 3 switching positions"
+    },
+    {
+      "prompt": "What is hysteresis in the context of sensors used within mechatronic systems?",
+      "options": [
+        "A sudden increase in output when input is constant",
+        "The difference between increasing and decreasing response of a sensor when input changes",
+        "Noise introduced by the sensor at low temperature",
+        "Complete loss of signal in high humidity"
+      ],
+      "answer": "The difference between increasing and decreasing response of a sensor when input changes"
+    },
+    {
+      "prompt": "In hydraulic systems, what parameter is most directly related to ‘flow rate’ through a valve?",
+      "options": [
+        "Pressure drop across the valve",
+        "Motor shaft speed",
+        "Sensor resolution",
+        "Cable length"
+      ],
+      "answer": "Pressure drop across the valve"
+    },
+    {
+      "prompt": "Which logic gate in a PLC ladder diagram will be TRUE only when both input conditions are TRUE?",
+      "options": [
+        "OR gate",
+        "NOT gate",
+        "AND gate",
+        "XOR gate"
+      ],
+      "answer": "AND gate"
+    },
+    {
+      "prompt": "What is a clutch coupling used for in mechanical drive systems within mechatronics?",
+      "options": [
+        "To increase speed by gear reduction",
+        "To connect/disconnect rotating shafts selectively",
+        "To sense rotational speed",
+        "To amplify torque"
+      ],
+      "answer": "To connect/disconnect rotating shafts selectively"
+    },
+    {
+      "prompt": "What is the main characteristic of an electro-pneumatic control circuit compared to purely pneumatic control?",
+      "options": [
+        "It uses hydraulic fluid instead of air",
+        "It uses electrical signals to actuate pneumatic valves",
+        "It requires no power supply",
+        "It cannot integrate sensors"
+      ],
+      "answer": "It uses electrical signals to actuate pneumatic valves"
+    },
+    {
+      "prompt": "When designing a mechatronic system module, what is the reason for documenting energy, mass and information flows? :contentReference[oaicite:4]{index=4}",
+      "options": [
+        "To reduce the number of sensors needed",
+        "To improve understanding of system interdependencies and for troubleshooting",
+        "To maximize the number of subsystems",
+        "To remove the need for mechanical drawings"
+      ],
+      "answer": "To improve understanding of system interdependencies and for troubleshooting"
+    },
+    {
+      "prompt": "Which component is classified as a ‘processing element’ in a pneumatic logic circuit?",
+      "options": [
+        "Directional control valve (DCV)",
+        "Work cylinder",
+        "Air receiver",
+        "Solenoid coil"
+      ],
+      "answer": "Directional control valve (DCV)"
+    },
+    {
+      "prompt": "Why is a filter used in hydraulic systems upstream of control valves?",
+      "options": [
+        "To heat the fluid",
+        "To prevent contamination entering sensitive components",
+        "To convert hydraulic fluid to gas",
+        "To increase pressure automatically"
+      ],
+      "answer": "To prevent contamination entering sensitive components"
+    },
+    {
+      "prompt": "Which programming language is typically used for professional PLCs like the S7-300 in the SMSCP Level 1 curriculum?",
+      "options": [
+        "Python",
+        "STEP 7 LAD (ladder logic)",
+        "Java",
+        "MATLAB"
+      ],
+      "answer": "STEP 7 LAD (ladder logic)"
     }
   ]
 }

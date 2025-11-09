@@ -7,7 +7,8 @@ def main_menu():
     print("2. View Quiz History")
     print("3. Log Maintenance Task")
     print("4. View Recent Tasks")
-    print("5. Exit")
+    print("5. View Top Quiz Scores")   # new option
+    print("6. Exit")
 
     choice = input("Your choice: ")
     return choice
@@ -32,6 +33,8 @@ def main():
         elif choice == "4":
             task_logger.view_tasks()
         elif choice == "5":
+            quiz.show_top_scores()
+        elif choice == "6":
             print("Goodbye!")
             break
         else:
@@ -39,3 +42,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
